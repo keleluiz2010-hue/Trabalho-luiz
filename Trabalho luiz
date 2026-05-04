@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>John von Neumann</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+  background: linear-gradient(135deg, #0f2027, #203a2e, #2c5f2d);
+  color:#e2e8f0;
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+header{
+  background: linear-gradient(135deg,#1b4332,#2d6a4f);
+  padding:50px;text-align:center;
+}
+
+nav{
+  display:flex;justify-content:center;gap:10px;
+  background:#1b4332;padding:15px;flex-wrap:wrap;
+}
+
+nav a{color:#fff;text-decoration:none;transition:0.3s;}
+nav a:hover{color:#95d5b2;transform:scale(1.1);}
+
+section{padding:50px 20px;max-width:1000px;margin:auto;}
+
+h2{margin-bottom:20px;color:#95d5b2;}
+
+.card{
+  background:#2d6a4f;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:15px;
+  transition:0.3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.img{
+  width:100%;
+  max-width:400px;
+  border-radius:15px;
+  margin:20px auto;
+  display:block;
+  transition:0.3s;
+}
+.img:hover{transform:scale(1.05);}
+
+.timeline{
+  border-left:3px solid #95d5b2;
+  padding-left:20px;
+}
+
+.timeline div{
+  margin-bottom:15px;
+}
+
+.quiz{
+  background:#2d6a4f;
+  padding:20px;
+  border-radius:15px;
+}
+
+.quiz button{
+  display:block;
+  margin:8px 0;
+  padding:10px;
+  width:100%;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:#40916c;
+  color:#fff;
+  transition:0.3s;
+}
+
+.quiz button:hover{
+  background:#74c69d;
+  transform:scale(1.03);
+}
+
+.result{
+  margin-top:15px;
+  font-weight:bold;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#081c15;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>John von Neumann</h1>
+<p>Gênio da computação moderna</p>
+</header>
+
+<nav>
+<a href="#bio">Biografia</a>
+<a href="#arquitetura">Arquitetura</a>
+<a href="#contribuicoes">Contribuições</a>
+<a href="#legado">Legado</a>
+<a href="#curiosidades">Curiosidades</a>
+<a href="#linha">Linha do Tempo</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section id="bio">
+<h2>Biografia</h2>
+<img class="img" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JohnvonNeumann.jpg">
+<p>
+John von Neumann nasceu em 1903, na Hungria. Foi um prodígio da matemática desde criança.
+Mudou-se para os Estados Unidos e participou do desenvolvimento dos primeiros computadores.
+</p>
+</section>
+
+<section id="arquitetura">
+<h2>Arquitetura de von Neumann</h2>
+<img class="img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Von_Neumann_architecture.svg/800px-Von_Neumann_architecture.svg.png">
+
+<p>
+A Arquitetura de von Neumann é um modelo de organização de computadores criado por John von Neumann na década de 1940. Esse modelo é a base da maioria dos computadores modernos.
+</p>
+
+<p>Ela funciona dividindo o sistema em quatro partes principais:</p>
+
+<div class="card">🧠 <strong>CPU</strong> – executa instruções e cálculos</div>
+<div class="card">💾 <strong>Memória</strong> – armazena dados e programas</div>
+<div class="card">⌨️ <strong>Entrada</strong> – recebe dados</div>
+<div class="card">🖥️ <strong>Saída</strong> – mostra resultados</div>
+
+<p>
+Uma das principais inovações foi o conceito de programa armazenado, onde dados e instruções ficam na mesma memória, tornando o sistema mais eficiente.
+</p>
+
+<p>
+Existe também o “gargalo de von Neumann”, uma limitação causada pela troca de dados entre CPU e memória.
+</p>
+</section>
+
+<section id="contribuicoes">
+<h2>Contribuições</h2>
+<div class="card">💻 Base da computação moderna</div>
+<div class="card">🎲 Teoria dos jogos</div>
+<div class="card">⚛️ Física quântica</div>
+<div class="card">📊 Economia e estatística</div>
+</section>
+
+<section id="legado">
+<h2>Legado</h2>
+
+<p>
+O legado de John von Neumann é extremamente importante para o mundo moderno. Ele ajudou a definir como os computadores funcionam até hoje.
+</p>
+
+<p>
+Seu modelo permitiu que programas e dados fossem armazenados juntos, tornando os computadores mais rápidos e flexíveis.
+</p>
+
+<p>
+Suas ideias influenciaram áreas como inteligência artificial, economia e ciência.
+</p>
+
+<p>
+Por isso, ele é considerado um dos maiores cientistas da história.
+</p>
+
+</section>
+
+<section id="curiosidades">
+<h2>Curiosidades</h2>
+<div class="card">🧠 Memória fotográfica</div>
+<div class="card">📚 Leitura extremamente rápida</div>
+<div class="card">🌍 Poliglota</div>
+<div class="card">⚡ Gênio dos cálculos</div>
+</section>
+
+<section id="linha">
+<h2>Linha do Tempo</h2>
+<div class="timeline">
+<div><strong>1903</strong> - Nasce em Budapeste</div>
+<div><strong>1910</strong> - Demonstra genialidade</div>
+<div><strong>1926</strong> - Doutorado</div>
+<div><strong>1933</strong> - Princeton</div>
+<div><strong>1944</strong> - Projeto Manhattan</div>
+<div><strong>1945</strong> - Arquitetura</div>
+<div><strong>1950</strong> - Teoria dos jogos</div>
+<div><strong>1957</strong> - Falecimento</div>
+</div>
+</section>
+
+<section id="quiz">
+<h2>Quiz</h2>
+<div class="quiz">
+
+<p>1. Quem foi?</p>
+<button onclick="check(this,true)">Matemático</button>
+<button onclick="check(this,false)">Cantor</button>
+
+<p>2. Criou?</p>
+<button onclick="check(this,true)">Arquitetura</button>
+<button onclick="check(this,false)">Celular</button>
+
+<p>3. Área?</p>
+<button onclick="check(this,true)">Matemática</button>
+<button onclick="check(this,false)">Esporte</button>
+
+<p>4. Trabalhou onde?</p>
+<button onclick="check(this,true)">Princeton</button>
+<button onclick="check(this,false)">Google</button>
+
+<p>5. Teoria?</p>
+<button onclick="check(this,true)">Jogos</button>
+<button onclick="check(this,false)">Evolução</button>
+
+<div class="result" id="result"></div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 - Trabalho escolar completo</p>
+</footer>
+
+<script>
+let score = 0;
+
+function check(btn, correct){
+  if(correct){
+    score++;
+    btn.style.background = "green";
+  } else {
+    btn.style.background = "red";
+  }
+  document.getElementById("result").innerText = "Pontuação: " + score;
+}
+</script>
+
+</body>
+</html>
